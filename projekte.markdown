@@ -78,3 +78,9 @@
     * Size: ?
     * Source Code: Git, https://github.com/weld/core
     * Bug Tracker: Jira, https://issues.jboss.org/browse/WELD
+
+* Hibernate
+    * Age: in git since 2007
+    * Size: ?
+    * Source Code: Git, https://github.com/hibernate/hibernate-orm
+    * Bug Tracker: Jira, https://hibernate.atlassian.net/browse/HHH
