@@ -35,7 +35,7 @@
 ## Projekte
 
 | Projekt | Since | Size | SCM | Issues | Notes
-| -------- | -------- | -------- | -------- | -------- |
+| -------- | -------- | -------- | -------- | -------- | -------- |
 | [Apache Commons Lang](http://commons.apache.org/) | 2002 | 64 KLOC | [Github](https://github.com/apache/commons-lang) | [Jira](https://issues.apache.org/jira/browse/LANG) |
 | [Google Guava](https://github.com/google/guava) | 2009 | 262 KLOC | [Github](https://github.com/google/guava) | [Google Code](https://code.google.com/p/guava-libraries/issues/list), now [Github](https://github.com/google/guava/issues) |
 | [Weld](https://github.com/weld/core) | 2008 | 114 KLOC | [Github](https://github.com/weld/core) | [Jira](https://issues.jboss.org/browse/WELD) |
