@@ -65,10 +65,16 @@
     * Age: ?
     * Size: ?
     * Source Code: SVN, http://ehcache.org/code/source-repository
-    * Bugtracker: Jira, https://jira.terracotta.org/jira/browse/EHC/
+    * Bug Tracker: Jira, https://jira.terracotta.org/jira/browse/EHC/
 
 * Glassfish
     * Age: since 2006
     * Size: ?
     * Source Code: SVN, https://java.net/projects/glassfish/sources/svn/show
-    * Bugtracker: Jira, https://java.net/jira/browse/GLASSFISH
+    * Bug Tracker: Jira, https://java.net/jira/browse/GLASSFISH
+
+* Weld
+    * Age: since 2008
+    * Size: ?
+    * Source Code: Git, https://github.com/weld/core
+    * Bug Tracker: Jira, https://issues.jboss.org/browse/WELD
