@@ -36,18 +36,11 @@
 
 | Projekt | Since | Size | SCM | Issues |
 | -------- | -------- | -------- | -------- | -------- |
-| [Apache Commons](http://commons.apache.org/) | 2002 | 275 files | [https://github.com/apache/commons-lang](Github) | [Jira](https://issues.apache.org/jira/browse/LANG) |
+| [Apache Commons Lang](http://commons.apache.org/) | 2002 | 64 KLOC | [Github](https://github.com/apache/commons-lang) | [Jira](https://issues.apache.org/jira/browse/LANG) |
+| [Google Guava](https://github.com/google/guava) | 2009 | 262 KLOC | [Github](https://github.com/google/guava) | [Google Code](https://code.google.com/p/guava-libraries/issues/list), now [Github](https://github.com/google/guava/issues) |
+| [Weld](https://github.com/weld/core) | 2008 | 114 KLOC | [Github](https://github.com/weld/core) | [Jira](https://issues.jboss.org/browse/WELD) |
+| [Hibernate ORM](https://github.com/hibernate/hibernate-orm) | 2007 | ? | [Github](https://github.com/hibernate/hibernate-orm) | [Jira](https://hibernate.atlassian.net/browse/HHH) |
 
-*  
-    * Age: since 2002
-    * Size: 275 code files in lang, many more components
-    * Bugtracker: Jira, https://issues.apache.org/jira/browse/LANG
-
-* Google Guava 
-    * Age: since 2009
-    * Size: ?
-    * Bugtracker: Google Code, https://code.google.com/p/guava-libraries/issues/list
-    * Source Code: SVN, https://code.google.com/p/guava-libraries/source/browse/
 
 * log4j http://logging.apache.org/log4j
     * Age: since 1996, version 2.0 since 2014
@@ -76,15 +69,3 @@
     * Size: ?
     * Source Code: SVN, https://java.net/projects/glassfish/sources/svn/show
     * Bug Tracker: Jira, https://java.net/jira/browse/GLASSFISH
-
-* Weld
-    * Age: since 2008
-    * Size: ?
-    * Source Code: Git, https://github.com/weld/core
-    * Bug Tracker: Jira, https://issues.jboss.org/browse/WELD
-
-* Hibernate
-    * Age: in git since 2007
-    * Size: ?
-    * Source Code: Git, https://github.com/hibernate/hibernate-orm
-    * Bug Tracker: Jira, https://hibernate.atlassian.net/browse/HHH
