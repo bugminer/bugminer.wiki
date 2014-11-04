@@ -44,8 +44,7 @@
 | [Grizzly](https://grizzly.java.net/) | 2009 | 143 KLOC | [Git](https://grizzly.java.net/scm.html) (java.net account required), [inofficial mirror](https://github.com/GrizzlyNIO/grizzly-mirror) | [Jira](https://java.net/jira/browse/GRIZZLY) |
 | [JUnit](https://github.com/junit-team/junit) | 2000 | 25 KLOC | [Github](https://github.com/junit-team/junit) | [Github](https://github.com/junit-team/junit/issues) |
 | [spring framework](https://github.com/spring-projects/spring-framework) | 2008 | 491 KLOC | [Github](https://github.com/spring-projects/spring-framework) | [Jira](https://jira.spring.io/browse/SPR) | Gradle
-| [elasticsearch](https://github.com/elasticsearch/elasticsearch) | 2010 | 412 KLOC | [Github](https://github.com
-/elasticsearch/elasticsearch) | [Github](https://github.com/elasticsearch/elasticsearch/issues)
+| [elasticsearch](https://github.com/elasticsearch/elasticsearch) | 2010 | 412 KLOC | [Github](https://github.com/elasticsearch/elasticsearch) | [Github](https://github.com/elasticsearch/elasticsearch/issues)
 | [Jenkins](http://jenkins-ci.org/) | 2006 | 105 KLOC | [Github](https://github.com/jenkinsci/jenkins) | [Jira](https://issues.jenkins-ci.org/browse/JENKINS)
 
 * log4j http://logging.apache.org/log4j
