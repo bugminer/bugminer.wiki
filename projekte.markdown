@@ -41,7 +41,8 @@
 | [Weld](https://github.com/weld/core) | 2008 | 114 KLOC | [Github](https://github.com/weld/core) | [Jira](https://issues.jboss.org/browse/WELD) |
 | [Hibernate ORM](https://github.com/hibernate/hibernate-orm) | 2007 | 481 KLOC Java + 52 KLOC XML | [Github](https://github.com/hibernate/hibernate-orm) | [Jira](https://hibernate.atlassian.net/browse/HHH) |
 | [JGit](http://www.eclipse.org/jgit) | 2009 | 144 KLOC | [Git](https://github.com/eclipse/jgit) | [Bugzilla](https://bugs.eclipse.org/bugs/buglist.cgi?query_format=advanced&short_desc_type=allwordssubstr&short_desc=&classification=Technology&product=JGit&long_desc_type=allwordssubstr&long_desc=&bug_file_loc_type=allwordssubstr&bug_file_loc=&status_whiteboard_type=allwordssubstr&status_whiteboard=&keywords_type=allwords&keywords=&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&emailtype1=exact&email1=&emailtype2=substring&email2=&bugidtype=include&bug_id=&votes=&chfieldfrom=&chfieldto=Now&chfieldvalue=&cmdtype=doit&order=Reuse+same+sort+as+last+time&field0-0-0=noop&type0-0-0=noop&value0-0-0=)
-| [Grizzly](https://grizzly.java.net/) | 2009 | 143 KLOC | [Git](https://grizzly.java.net/scm.html) (java.net account required), [inofficial mirror](https://github.com/GrizzlyNIO/grizzly-mirror) | [Jira](https://java.net/jira/browse/GRIZZLY)
+| [Grizzly](https://grizzly.java.net/) | 2009 | 143 KLOC | [Git](https://grizzly.java.net/scm.html) (java.net account required), [inofficial mirror](https://github.com/GrizzlyNIO/grizzly-mirror) | [Jira](https://java.net/jira/browse/GRIZZLY) |
+| [JUnit](https://github.com/junit-team/junit) | 2000 | 25 KLOC | [Github](https://github.com/junit-team/junit) | [Github](https://github.com/junit-team/junit/issues) |
 
 * log4j http://logging.apache.org/log4j
     * Age: since 1996, version 2.0 since 2014
