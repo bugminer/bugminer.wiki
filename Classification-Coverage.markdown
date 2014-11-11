@@ -4,10 +4,12 @@ Bei der Klassifizierung werden die gelöschten Zeilen mit Zeilennummer klassifiz
 
 Beispiel:
 
+~~~
 gemeinsameZeile
 -gelöschteZeile
 +neueZeile1
 +neueZeile2
+~~~
 
 ergibt: Zeile 2 wurde gelöscht, an Zeile 2 wurden 2 Zeilen eingefügt
 
