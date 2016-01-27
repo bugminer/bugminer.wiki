@@ -46,6 +46,7 @@
 | [spring framework](https://github.com/spring-projects/spring-framework) | 2008 | 491 KLOC | [Github](https://github.com/spring-projects/spring-framework) | [Jira](https://jira.spring.io/browse/SPR) | Gradle
 | [elasticsearch](https://github.com/elasticsearch/elasticsearch) | 2010 | 412 KLOC | [Github](https://github.com/elasticsearch/elasticsearch) | [Github](https://github.com/elasticsearch/elasticsearch/issues)
 | [Jenkins](http://jenkins-ci.org/) | 2006 | 105 KLOC | [Github](https://github.com/jenkinsci/jenkins) | [Jira](https://issues.jenkins-ci.org/browse/JENKINS)
+| [Apache-Ivy](http://ant.apache.org/) | 2005 | 291 KLOC | [Git](https://git-wip-us.apache.org/repos/asf/ant-ivy.git) | [Jira](http://issues.apache.org/jira/browse/IVY)| ant
 
 * log4j http://logging.apache.org/log4j
     * Age: since 1996, version 2.0 since 2014
